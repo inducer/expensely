@@ -19,7 +19,7 @@ class Currency(models.Model):
         return self.symbol + " -- " + self.name
 
 
-class account_category:  # ruff:ignore[invalid-class-name]
+class account_category:  # ruff:ignore[non-camel-case-class-name]
     # negative = payment
     funding_source = "fund"
 
