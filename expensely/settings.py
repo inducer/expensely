@@ -17,7 +17,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(__file__))
 
 local_settings = {}
 try:
-    with open(join(BASE_DIR, "local_settings.py")) as inf:
+    with open(join(BASE_DIR, "local_settings.py"), "rb") as inf:
         local_settings_contents = inf.read()
 except OSError:
     pass
